@@ -1,5 +1,13 @@
 Types, also known as typecasting, or sometimes referred to as coercion, are Attributary's way of converting one class to another.
 
+# When it happens
+
+Whenever an attribute is written to, it will be casted.
+
+# When it doesn't happen
+
+A default value is assumed to be already casted.
+
 # Default Types
 
 Attributary comes with some really naive types out of the box. [View them](https://github.com/joshmn/attributary/tree/master/lib/attributary/types)
