@@ -32,7 +32,17 @@ For the `gender` attribute, we check for the inclusion of the value in the array
  
 # Errors
 
+If a validation fails — regardless of how an attribute is validated — an error is raised or written to depending on the configuration.
+
+If the class has `raise_errors` to true, these errors will be raised. Otherwise, they will be held in the `attributary_errors` instance method.
+
+## Using `:validate`
+
 For a validation using the `:validate` key, a default error of `ValidationError` is raised.
+
+## Using `:collection`
+
+For a validation using the `:validate` key, a default error of `CollectionValidationError` is raised.
 
 # Custom errors
 
