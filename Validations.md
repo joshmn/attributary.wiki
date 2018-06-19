@@ -4,6 +4,7 @@ Validations are Attributary's way of validating an attribute before it is set.
 
 There are two ways of validating an attribute: with a proc, with an instance-method, and a collection. 
 
+```Ruby
 class Character
   include Attributary::DSL
 
@@ -17,6 +18,7 @@ class Character
     age > 18
   end 
 end 
+```
 
 ## The proc
 
