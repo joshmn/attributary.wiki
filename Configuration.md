@@ -1,4 +1,4 @@
-There are two types of configuration for Attributary: One on the project-level, and one on the class-level. They both have the same settings.
+There are two types of configuration for Attributary: One is globally (app-by-app basis), and one on the class-level. They both have the same settings.
 
 # Settings
 
